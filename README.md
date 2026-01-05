@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I’m Karla Medina
 
-<!--
-**karlamedin551-byte/karlamedin551-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Junior Data Analyst** and **TripleTen Data Analytics student** with a background in healthcare, operations, and customer-focused environments.
 
-Here are some ideas to get you started:
+## 🔍 About Me
+- 📊 Interested in data analysis, data cleaning, and insights generation  
+- 🧠 Experience working with structured data and documentation  
+- 🏥 Background in healthcare and manufacturing operations  
+- 🌎 Bilingual: English & Spanish  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Technical Skills
+- Python  
+- SQL  
+- Data Cleaning & Data Wrangling  
+- Exploratory Data Analysis (EDA)  
+- Tableau (foundational)  
+- GitHub  
+
+## 📁 Projects
+This GitHub contains projects completed as part of the **TripleTen Data Analytics program**, demonstrating:
+- Practical use of Python and SQL  
+- Data cleaning and analysis workflows  
+- Clear organization and documentation  
+
+## 🔗 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/karla-medina-7b2455216
